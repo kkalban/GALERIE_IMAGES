@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Galerie de Produits</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Bascule de thème -->
+  <header class="header">
+    <h1 class="header__title">Galerie de Produits</h1>
+    <button 
+      id="themeToggle" 
+      class="theme-toggle" 
+      role="switch" 
+      aria-checked="false" 
+      aria-label="Basculer thème clair/sombre">
+      🌙
+    </button>
+  </header>
+
+  <main>
+    <section class="gallery">
+      <!-- Produit 1 -->
+      <article class="card fade-in">
+        <span class="card__badge">Nouveau</span>
+        <img src="images/casque.jpg" alt="Produit 1" class="card__img">
+        <div class="card__content">
+          <h2 class="card__title">Casque Bluetooth</h2>
+          <p class="card__desc">Son haute qualité et design ergonomique.</p>
+          <p class="card__price">15 000 FCFA</p>
+          <a href="#" class="card__link">En savoir plus</a>
+          <button class="card__btn">Ajouter au panier</button>
+        </div>
+      </article>
+
+      <!-- Produit 2 -->
+      <article class="card fade-in">
+        <img src="images/montre.jpg" alt="Produit 2" class="card__img">
+        <div class="card__content">
+          <h2 class="card__title">Montre Connectée</h2>
+          <p class="card__desc">Suivi santé et notifications en temps réel.</p>
+          <p class="card__price">25 000 FCFA</p>
+          <a href="#" class="card__link">En savoir plus</a>
+          <button class="card__btn">Ajouter au panier</button>
+        </div>
+      </article>
+
+      <!-- Produit 3 -->
+      <article class="card fade-in">
+        <span class="card__badge card__badge--promo">-15%</span>
+        <img src="images/sac_a_dos.jpg" alt="Produit 3" class="card__img">
+        <div class="card__content">
+          <h2 class="card__title">Sac à Dos Urbain</h2>
+          <p class="card__desc">Résistant à l’eau, idéal pour le quotidien.</p>
+          <p class="card__price">32 500 FCFA</p>
+          <a href="#" class="card__link">En savoir plus</a>
+          <button class="card__btn">Ajouter au panier</button>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
